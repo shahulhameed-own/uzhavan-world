@@ -1,0 +1,158 @@
+{
+  "entities": {
+    "FarmerProfile": {
+      "title": "FarmerProfile",
+      "description": "Authenticated farmer account and field profile stored per user UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "district": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "village": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 24
+        },
+        "cropType": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "soilType": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "sowingDate": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 20
+        },
+        "growthStage": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "farmAreaAcres": {
+          "type": "number"
+        },
+        "season": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "bioNote": {
+          "type": "string",
+          "maxLength": 280
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 24
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "name",
+        "district",
+        "village",
+        "phone",
+        "cropType",
+        "soilType",
+        "sowingDate",
+        "growthStage",
+        "farmAreaAcres",
+        "season",
+        "bioNote",
+        "preferredLanguage",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FarmerAlert": {
+      "title": "FarmerAlert",
+      "description": "Real-time SMS, WhatsApp, or App alert dispatched to an authenticated farmer.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "channel": {
+          "type": "string",
+          "enum": ["WhatsApp", "SMS", "Mobile App"],
+          "maxLength": 20
+        },
+        "recipient": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 32
+        },
+        "language": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 24
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "status": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 64
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "channel",
+        "recipient",
+        "language",
+        "message",
+        "status",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/farmers/{farmerId}": {
+      "schema": { "$ref": "#/entities/FarmerProfile" },
+      "description": "Private farmer profile and field configuration isolated per authenticated owner."
+    },
+    "/farmer_alerts/{alertId}": {
+      "schema": { "$ref": "#/entities/FarmerAlert" },
+      "description": "Real-time SMS and WhatsApp alert records owned by the authenticated farmer."
+    }
+  }
+}

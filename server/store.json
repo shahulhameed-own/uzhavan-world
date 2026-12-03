@@ -1,0 +1,800 @@
+{
+  "profile": {
+    "id": "farmer-self",
+    "name": "Selvamurugan K.",
+    "district": "Thanjavur",
+    "village": "Kumbakonam",
+    "phone": "+91 98421 44120",
+    "cropType": "Rice (Samba / Ponni)",
+    "soilType": "Alluvial Delta Clay",
+    "sowingDate": "2026-09-18",
+    "growthStage": "Active Tillering (Day 62)",
+    "farmAreaAcres": 4.5,
+    "season": "Samba / Rabi (Oct–Feb)",
+    "bioNote": "Seeding ADT-45 & Ponni Rice in 4.5 acres using SRI spacing and drip bund water sensors.",
+    "preferredLanguage": "Tamil"
+  },
+  "sowingNetwork": [
+    {
+      "id": "farmer-self",
+      "farmerName": "Selvamurugan K.",
+      "district": "Thanjavur",
+      "village": "Kumbakonam",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4.5,
+      "sowingDate": "2026-12-03",
+      "bioNote": "Seeding ADT-45 & Ponni Rice in 4.5 acres using SRI spacing and drip bund water sensors.",
+      "isCurrentUser": true
+    },
+    {
+      "id": "tn-01",
+      "farmerName": "Karthikeyan M.",
+      "district": "Thanjavur",
+      "village": "Pattukkottai",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 6,
+      "sowingDate": "2026-09-22",
+      "bioNote": "Sowing Ponni paddy across 6 acres near Grand Anicut canal."
+    },
+    {
+      "id": "tn-02",
+      "farmerName": "Meenakshi Sundaram",
+      "district": "Nagapattinam",
+      "village": "Mayiladuthurai",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 5,
+      "sowingDate": "2026-09-25",
+      "bioNote": "Transplanting Samba paddy with green manure basal dose."
+    },
+    {
+      "id": "tn-03",
+      "farmerName": "Ramasamy G.",
+      "district": "Cuddalore",
+      "village": "Chidambaram",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 3.5,
+      "sowingDate": "2026-10-01",
+      "bioNote": "Planting CR-1009 flood-tolerant rice variety."
+    },
+    {
+      "id": "tn-04",
+      "farmerName": "Valliappan P.",
+      "district": "Tiruchirappalli",
+      "village": "Lalgudi",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4,
+      "sowingDate": "2026-09-29",
+      "bioNote": "Seeding Samba rice with Cauvery channel supply."
+    },
+    {
+      "id": "tn-05",
+      "farmerName": "Anbazhagan S.",
+      "district": "Tirunelveli",
+      "village": "Ambasamudram",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 3,
+      "sowingDate": "2026-10-05",
+      "bioNote": "Pishanam paddy crop under Thamirabarani ayacut."
+    },
+    {
+      "id": "tn-06",
+      "farmerName": "Subramanian R.",
+      "district": "Thanjavur",
+      "village": "Orathanadu",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 7,
+      "sowingDate": "2026-09-20",
+      "bioNote": "Direct seeded Samba rice to reduce transplanting labor."
+    },
+    {
+      "id": "tn-07",
+      "farmerName": "Palanisamy V.",
+      "district": "Erode",
+      "village": "Gobichettipalayam",
+      "crop": "Turmeric",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4.2,
+      "sowingDate": "2026-06-15",
+      "bioNote": "Erode GI-tag Finger Turmeric under automated drip."
+    },
+    {
+      "id": "tn-08",
+      "farmerName": "Kaveri Ammal",
+      "district": "Erode",
+      "village": "Bhavani",
+      "crop": "Turmeric",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 2.5,
+      "sowingDate": "2026-06-28",
+      "bioNote": "Organic turmeric raised beds with neem cake."
+    },
+    {
+      "id": "tn-09",
+      "farmerName": "Senthil Nathan",
+      "district": "Tiruchirappalli",
+      "village": "Musiri",
+      "crop": "Banana (Poovan / Nendran)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 5.5,
+      "sowingDate": "2026-08-10",
+      "bioNote": "Tissue culture Poovan & Karpooravalli banana."
+    },
+    {
+      "id": "tn-10",
+      "farmerName": "Murugesan T.",
+      "district": "Coimbatore",
+      "village": "Pollachi",
+      "crop": "Banana (Poovan / Nendran)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4,
+      "sowingDate": "2026-08-19",
+      "bioNote": "Nendran banana intercropped with coconut."
+    },
+    {
+      "id": "tn-11",
+      "farmerName": "Lakshmi Narayanan",
+      "district": "Madurai",
+      "village": "Melur",
+      "crop": "Groundnut",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 3.8,
+      "sowingDate": "2026-10-12",
+      "bioNote": "VRI-8 high-oil groundnut for direct cold-press buyers."
+    },
+    {
+      "id": "tn-12",
+      "farmerName": "Dhanasekaran K.",
+      "district": "Villupuram",
+      "village": "Tindivanam",
+      "crop": "Groundnut",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4.5,
+      "sowingDate": "2026-10-08",
+      "bioNote": "Irrigated Rabi groundnut in sandy loam soil."
+    },
+    {
+      "id": "tn-13",
+      "farmerName": "Saravanan B.",
+      "district": "Thoothukudi",
+      "village": "Kovilpatti",
+      "crop": "Black Gram (Urad)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 5,
+      "sowingDate": "2026-10-18",
+      "bioNote": "VBN-8 Black Gram in Karisal black soil — low water need."
+    },
+    {
+      "id": "tn-14",
+      "farmerName": "Revathi D.",
+      "district": "Salem",
+      "village": "Attur",
+      "crop": "Maize",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 3.5,
+      "sowingDate": "2026-10-14",
+      "bioNote": "Hybrid yellow maize with pheromone traps for FAW."
+    },
+    {
+      "id": "tn-15",
+      "farmerName": "Ganesan N.",
+      "district": "Coimbatore",
+      "village": "Palladam",
+      "crop": "Small Onion (Shallots)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 2.2,
+      "sowingDate": "2026-10-20",
+      "bioNote": "CO-4 Shallots with raised-bed drip irrigation."
+    },
+    {
+      "id": "tn-16",
+      "farmerName": "Velmurugan A.",
+      "district": "Cuddalore",
+      "village": "Panruti",
+      "crop": "Sugarcane",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 6,
+      "sowingDate": "2026-07-11",
+      "bioNote": "CO-86032 sugarcane under subsurface drip fertigation."
+    },
+    {
+      "id": "tn-17",
+      "farmerName": "Jayanthi M.",
+      "district": "Madurai",
+      "village": "Usilampatti",
+      "crop": "Cotton",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4,
+      "sowingDate": "2026-09-10",
+      "bioNote": "Winter irrigated cotton with sticky traps."
+    },
+    {
+      "id": "tn-18",
+      "farmerName": "Arumugam C.",
+      "district": "Salem",
+      "village": "Omalur",
+      "crop": "Tomato",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 1.8,
+      "sowingDate": "2026-10-24",
+      "bioNote": "Staked hybrid tomato for direct city apartment boxes."
+    },
+    {
+      "id": "tn-19",
+      "farmerName": "Periyasamy K.",
+      "district": "Vellore",
+      "village": "Gudiyatham",
+      "crop": "Groundnut",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 3,
+      "sowingDate": "2026-10-15",
+      "bioNote": "TMV-7 groundnut with gypsum application at pegging."
+    },
+    {
+      "id": "tn-20",
+      "farmerName": "Sivakami R.",
+      "district": "Nagapattinam",
+      "village": "Sirkazhi",
+      "crop": "Rice (Samba / Ponni)",
+      "season": "Samba / Rabi (Oct–Feb)",
+      "acres": 4,
+      "sowingDate": "2026-09-27",
+      "bioNote": "Traditional Mapillai Samba & Ponni paddy plots."
+    }
+  ],
+  "marketplace": [
+    {
+      "id": "mkt-01",
+      "cropName": "Traditional Ponni Boiled Rice",
+      "variety": "ADT-45 Cauvery Delta Grade A",
+      "category": "Grains",
+      "farmerName": "Selvamurugan K.",
+      "district": "Thanjavur",
+      "village": "Kumbakonam",
+      "directPricePerKg": 58,
+      "middlemanMandiPricePerKg": 39,
+      "retailMarketPricePerKg": 74,
+      "availableKg": 1450,
+      "harvestDate": "2026-11-12",
+      "organicCertified": true,
+      "imageUrl": "/src/assets/images/market_ponni_rice_1795193329578.jpg",
+      "ordersPlaced": 19
+    },
+    {
+      "id": "mkt-02",
+      "cropName": "Erode GI Finger Turmeric",
+      "variety": "High Curcumin Sun-Cured (4.8%)",
+      "category": "Spices",
+      "farmerName": "Palanisamy V.",
+      "district": "Erode",
+      "village": "Gobichettipalayam",
+      "directPricePerKg": 185,
+      "middlemanMandiPricePerKg": 128,
+      "retailMarketPricePerKg": 240,
+      "availableKg": 620,
+      "harvestDate": "2026-11-08",
+      "organicCertified": true,
+      "ordersPlaced": 31
+    },
+    {
+      "id": "mkt-03",
+      "cropName": "Pollachi Nendran & Poovan Banana",
+      "variety": "Farm-Ripened Natural Bunch",
+      "category": "Fruits",
+      "farmerName": "Murugesan T.",
+      "district": "Coimbatore",
+      "village": "Pollachi",
+      "directPricePerKg": 48,
+      "middlemanMandiPricePerKg": 30,
+      "retailMarketPricePerKg": 68,
+      "availableKg": 880,
+      "harvestDate": "2026-11-18",
+      "organicCertified": false,
+      "ordersPlaced": 14
+    },
+    {
+      "id": "mkt-04",
+      "cropName": "Kovilpatti VBN-8 Black Gram",
+      "variety": "Unpolished Whole Urad Dal",
+      "category": "Pulses",
+      "farmerName": "Saravanan B.",
+      "district": "Thoothukudi",
+      "village": "Kovilpatti",
+      "directPricePerKg": 132,
+      "middlemanMandiPricePerKg": 94,
+      "retailMarketPricePerKg": 168,
+      "availableKg": 540,
+      "harvestDate": "2026-11-10",
+      "organicCertified": true,
+      "ordersPlaced": 22
+    },
+    {
+      "id": "mkt-05",
+      "cropName": "Palladam Small Onions (Shallots)",
+      "variety": "CO-4 Dry Cured Farm Grade",
+      "category": "Vegetables",
+      "farmerName": "Ganesan N.",
+      "district": "Coimbatore",
+      "village": "Palladam",
+      "directPricePerKg": 62,
+      "middlemanMandiPricePerKg": 40,
+      "retailMarketPricePerKg": 88,
+      "availableKg": 920,
+      "harvestDate": "2026-11-17",
+      "organicCertified": false,
+      "ordersPlaced": 27
+    },
+    {
+      "id": "mkt-06",
+      "cropName": "Tindivanam VRI-8 Groundnut Kernels",
+      "variety": "Cold-Press Oil & Roasting Grade",
+      "category": "Pulses",
+      "farmerName": "Dhanasekaran K.",
+      "district": "Villupuram",
+      "village": "Tindivanam",
+      "directPricePerKg": 118,
+      "middlemanMandiPricePerKg": 82,
+      "retailMarketPricePerKg": 152,
+      "availableKg": 760,
+      "harvestDate": "2026-11-14",
+      "organicCertified": true,
+      "ordersPlaced": 16
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq-01",
+      "name": "Mahindra Arjun Novo 605 + 7ft Rotavator",
+      "category": "Tractor",
+      "ownerName": "Cauvery Delta Farmer Producer Co. (FPO)",
+      "district": "Thanjavur",
+      "village": "Papanasam",
+      "ratePerHour": 780,
+      "ratePerDay": 5200,
+      "purchaseCostSavedLakhs": 10.5,
+      "hpOrSpec": "57 HP · 4WD · Wet Puddling Ready",
+      "available": true,
+      "bookingsCount": 42,
+      "nextAvailableDate": "2026-11-22"
+    },
+    {
+      "id": "eq-02",
+      "name": "Kubota DC-68G Track Paddy Combine Harvester",
+      "category": "Harvester",
+      "ownerName": "Senthilkumar Agri Rentals",
+      "district": "Thanjavur",
+      "village": "Kumbakonam",
+      "ratePerHour": 1850,
+      "ratePerDay": 13500,
+      "purchaseCostSavedLakhs": 24,
+      "hpOrSpec": "68 HP · Rubber Track · Low Grain Loss",
+      "available": true,
+      "bookingsCount": 28,
+      "nextAvailableDate": "2026-11-21"
+    },
+    {
+      "id": "eq-03",
+      "name": "DGCA-Approved 16L Agri-Spray Drone",
+      "category": "Drone & Spray",
+      "ownerName": "Kongu Smart Agro Hub",
+      "district": "Erode",
+      "village": "Perundurai",
+      "ratePerHour": 650,
+      "ratePerDay": 4200,
+      "purchaseCostSavedLakhs": 6.8,
+      "hpOrSpec": "16L Tank · Covers 4 Acres / Hour · Certified Pilot Included",
+      "available": true,
+      "bookingsCount": 37,
+      "nextAvailableDate": "2026-11-21"
+    },
+    {
+      "id": "eq-04",
+      "name": "8-Row Automatic Paddy Transplanter",
+      "category": "Sowing",
+      "ownerName": "Mayiladuthurai Cooperative Society",
+      "district": "Nagapattinam",
+      "village": "Sirkazhi",
+      "ratePerHour": 900,
+      "ratePerDay": 6000,
+      "purchaseCostSavedLakhs": 12.2,
+      "hpOrSpec": "Ride-On · Cuts Transplanting Labor by 70%",
+      "available": true,
+      "bookingsCount": 19,
+      "nextAvailableDate": "2026-11-23"
+    },
+    {
+      "id": "eq-05",
+      "name": "Laser Guided Land Leveller + 50HP Tractor",
+      "category": "Tillage",
+      "ownerName": "Vaigai Precision Farms",
+      "district": "Madurai",
+      "village": "Melur",
+      "ratePerHour": 950,
+      "ratePerDay": 6400,
+      "purchaseCostSavedLakhs": 11.4,
+      "hpOrSpec": "Saves 25% Irrigation Water · ±1.5cm Accuracy",
+      "available": true,
+      "bookingsCount": 24,
+      "nextAvailableDate": "2026-11-22"
+    }
+  ],
+  "irrigationZones": [
+    {
+      "id": "zone-1",
+      "name": "North Delta Paddy Plot (2.5 ac)",
+      "crop": "Rice (Samba / Ponni)",
+      "soilType": "Alluvial Delta Clay",
+      "moisturePct": 55,
+      "soilTempC": 26.8,
+      "ecLevel": 1.35,
+      "minThresholdPct": 45,
+      "targetMoisturePct": 72,
+      "autoMode": true,
+      "valveOpen": false,
+      "rainDelayActive": false,
+      "flowRateLpm": 0,
+      "todayLitersUsed": 3840,
+      "lastActionNote": "Synced with UZH-NODE-01 sensor (55% moisture · 2.6 mm/hr drizzle detected).",
+      "history": [
+        {
+          "time": "06:00",
+          "moisture": 52
+        },
+        {
+          "time": "09:00",
+          "moisture": 51
+        },
+        {
+          "time": "12:00",
+          "moisture": 50
+        },
+        {
+          "time": "15:00",
+          "moisture": 53
+        },
+        {
+          "time": "Now",
+          "moisture": 55
+        }
+      ]
+    },
+    {
+      "id": "zone-2",
+      "name": "East Drip Banana Block (1.2 ac)",
+      "crop": "Banana (Poovan / Nendran)",
+      "soilType": "Red Loamy Soil",
+      "moisturePct": 61,
+      "soilTempC": 26.8,
+      "ecLevel": 1.62,
+      "minThresholdPct": 50,
+      "targetMoisturePct": 70,
+      "autoMode": true,
+      "valveOpen": false,
+      "rainDelayActive": false,
+      "flowRateLpm": 0,
+      "todayLitersUsed": 1620,
+      "lastActionNote": "Optimal root-zone moisture (61%). Valve held closed to conserve water.",
+      "history": [
+        {
+          "time": "06:00",
+          "moisture": 52
+        },
+        {
+          "time": "09:00",
+          "moisture": 68
+        },
+        {
+          "time": "12:00",
+          "moisture": 65
+        },
+        {
+          "time": "15:00",
+          "moisture": 63
+        },
+        {
+          "time": "Now",
+          "moisture": 61
+        }
+      ]
+    },
+    {
+      "id": "zone-3",
+      "name": "South Intercrop Pulse Strip (0.8 ac)",
+      "crop": "Black Gram (Urad)",
+      "soilType": "Sandy Loam",
+      "moisturePct": 42,
+      "soilTempC": 28.9,
+      "ecLevel": 1.12,
+      "minThresholdPct": 38,
+      "targetMoisturePct": 60,
+      "autoMode": true,
+      "valveOpen": false,
+      "rainDelayActive": false,
+      "flowRateLpm": 0,
+      "todayLitersUsed": 740,
+      "lastActionNote": "Standby: Moisture 42% above 38% minimum threshold.",
+      "history": [
+        {
+          "time": "06:00",
+          "moisture": 49
+        },
+        {
+          "time": "09:00",
+          "moisture": 47
+        },
+        {
+          "time": "12:00",
+          "moisture": 45
+        },
+        {
+          "time": "15:00",
+          "moisture": 43
+        },
+        {
+          "time": "Now",
+          "moisture": 42
+        }
+      ]
+    }
+  ],
+  "alertLogs": [
+    {
+      "id": "alert-1796324296887",
+      "channel": "SMS",
+      "recipient": "+919842144120",
+      "language": "Tamil",
+      "message": "உழவன் உலகம்: கனமழை எச்சரிக்கை",
+      "sentAt": "03 Dec 2026, 06:58 pm",
+      "status": "Live Broadcast + SMS Ready",
+      "waLink": "https://wa.me/919842144120?text=%E0%AE%89%E0%AE%B4%E0%AE%B5%E0%AE%A9%E0%AF%8D%20%E0%AE%89%E0%AE%B2%E0%AE%95%E0%AE%AE%E0%AF%8D%3A%20%E0%AE%95%E0%AE%A9%E0%AE%AE%E0%AE%B4%E0%AF%88%20%E0%AE%8E%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88",
+      "smsLink": "sms:+919842144120?body=%E0%AE%89%E0%AE%B4%E0%AE%B5%E0%AE%A9%E0%AF%8D%20%E0%AE%89%E0%AE%B2%E0%AE%95%E0%AE%AE%E0%AF%8D%3A%20%E0%AE%95%E0%AE%A9%E0%AE%AE%E0%AE%B4%E0%AF%88%20%E0%AE%8E%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88"
+    },
+    {
+      "id": "alert-init-1",
+      "channel": "WhatsApp",
+      "recipient": "+91 98421 44120",
+      "language": "Tamil",
+      "message": "உழவன் உலகம் எச்சரிக்கை: தஞ்சாவூர் பகுதியில் அடுத்த 48 மணி நேரத்தில் மிதமான மழை வாய்ப்பு. நெல் வயலில் வடிகால் வாய்க்கால்களை சுத்தம் செய்து, யூரியா தெளிப்பை தள்ளி வைக்கவும்.",
+      "sentAt": "2026-11-20 07:15",
+      "status": "Delivered"
+    },
+    {
+      "id": "alert-init-2",
+      "channel": "SMS",
+      "recipient": "+91 98421 44120",
+      "language": "English",
+      "message": "Uzhavan World Hardware Sync: Node UZH-NODE-01 linked to North Delta Paddy Plot. Barometric pressure & Open-Meteo fusion active.",
+      "sentAt": "2026-11-20 08:05",
+      "status": "Delivered"
+    }
+  ],
+  "hardwareDevices": [
+    {
+      "id": "UZH-NODE-01",
+      "name": "North Delta Field Station (ESP32-S3 + BME280 + NPK)",
+      "zoneId": "zone-1",
+      "district": "Thanjavur",
+      "transport": "HTTP REST",
+      "apiToken": "uzh_delta_kumbakonam_9a4f2c1e8b",
+      "batteryPct": 92,
+      "rssiDbm": -64,
+      "lastSeenAt": "2026-12-03T13:19:18.633Z",
+      "firmwareVersion": "v2.4.1",
+      "packetCount": 148
+    },
+    {
+      "id": "UZH-LORA-02",
+      "name": "East Bund Ultrasonic Flood & Rain Node (LoRaWAN)",
+      "zoneId": "zone-2",
+      "district": "Thanjavur",
+      "transport": "LoRaWAN / MQTT",
+      "apiToken": "uzh_lora_eastbund_7e3b1a0c5d",
+      "batteryPct": 86,
+      "rssiDbm": -78,
+      "lastSeenAt": "2026-12-03T13:11:18.634Z",
+      "firmwareVersion": "v1.9.0",
+      "packetCount": 94
+    }
+  ],
+  "sensorReadings": [
+    {
+      "id": "seed-sr-1",
+      "deviceId": "UZH-NODE-01",
+      "transport": "HTTP REST",
+      "recordedAt": "2026-12-03T10:25:20.256Z",
+      "timeLabel": "10:25",
+      "soilMoisturePct": 52,
+      "soilTempC": 27.1,
+      "airTempC": 30.8,
+      "airHumidityPct": 76,
+      "pressureHpa": 1011.6,
+      "rainRateMmHr": 0,
+      "leafWetnessPct": 32,
+      "waterLevelCm": 4,
+      "windSpeedKmh": 11.2,
+      "soilPh": 6.7,
+      "ecDsM": 1.32,
+      "nitrogenMgKg": 245,
+      "phosphorusMgKg": 24,
+      "potassiumMgKg": 210,
+      "batteryPct": 92,
+      "rssiDbm": -64
+    },
+    {
+      "id": "seed-sr-2",
+      "deviceId": "UZH-NODE-01",
+      "transport": "HTTP REST",
+      "recordedAt": "2026-12-03T11:10:20.256Z",
+      "timeLabel": "11:10",
+      "soilMoisturePct": 51,
+      "soilTempC": 27.3,
+      "airTempC": 31.1,
+      "airHumidityPct": 78,
+      "pressureHpa": 1011.1,
+      "rainRateMmHr": 0,
+      "leafWetnessPct": 38,
+      "waterLevelCm": 4.2,
+      "windSpeedKmh": 12.6,
+      "soilPh": 6.7,
+      "ecDsM": 1.33,
+      "nitrogenMgKg": 244,
+      "phosphorusMgKg": 24,
+      "potassiumMgKg": 210,
+      "batteryPct": 92,
+      "rssiDbm": -64
+    },
+    {
+      "id": "seed-sr-3",
+      "deviceId": "UZH-NODE-01",
+      "transport": "HTTP REST",
+      "recordedAt": "2026-12-03T11:55:20.256Z",
+      "timeLabel": "11:55",
+      "soilMoisturePct": 50,
+      "soilTempC": 27.4,
+      "airTempC": 30.6,
+      "airHumidityPct": 81,
+      "pressureHpa": 1010.3,
+      "rainRateMmHr": 0.4,
+      "leafWetnessPct": 48,
+      "waterLevelCm": 4.5,
+      "windSpeedKmh": 14.5,
+      "soilPh": 6.6,
+      "ecDsM": 1.34,
+      "nitrogenMgKg": 243,
+      "phosphorusMgKg": 23,
+      "potassiumMgKg": 209,
+      "batteryPct": 92,
+      "rssiDbm": -64
+    },
+    {
+      "id": "seed-sr-4",
+      "deviceId": "UZH-NODE-01",
+      "transport": "HTTP REST",
+      "recordedAt": "2026-12-03T12:40:20.256Z",
+      "timeLabel": "12:40",
+      "soilMoisturePct": 53,
+      "soilTempC": 27,
+      "airTempC": 29.9,
+      "airHumidityPct": 84,
+      "pressureHpa": 1009.4,
+      "rainRateMmHr": 1.8,
+      "leafWetnessPct": 62,
+      "waterLevelCm": 5.1,
+      "windSpeedKmh": 16.8,
+      "soilPh": 6.6,
+      "ecDsM": 1.35,
+      "nitrogenMgKg": 242,
+      "phosphorusMgKg": 23,
+      "potassiumMgKg": 208,
+      "batteryPct": 92,
+      "rssiDbm": -64
+    },
+    {
+      "id": "seed-sr-5",
+      "deviceId": "UZH-NODE-01",
+      "transport": "HTTP REST",
+      "recordedAt": "2026-12-03T13:21:20.256Z",
+      "timeLabel": "13:21",
+      "soilMoisturePct": 55,
+      "soilTempC": 26.8,
+      "airTempC": 29.4,
+      "airHumidityPct": 86,
+      "pressureHpa": 1008.7,
+      "rainRateMmHr": 2.6,
+      "leafWetnessPct": 71,
+      "waterLevelCm": 5.8,
+      "windSpeedKmh": 18.4,
+      "soilPh": 6.6,
+      "ecDsM": 1.35,
+      "nitrogenMgKg": 242,
+      "phosphorusMgKg": 23,
+      "potassiumMgKg": 208,
+      "batteryPct": 92,
+      "rssiDbm": -64
+    }
+  ],
+  "fusedPrediction": {
+    "computedAt": "2026-12-03T18:58:16.853Z",
+    "deviceId": "UZH-NODE-01",
+    "district": "Thanjavur",
+    "overallLevel": "Warning",
+    "acknowledged": false,
+    "headline": "WEATHER & SENSOR WARNING: Fungal & Pest Outbreak (72/100) — Raining now (2.6 mm/hr at field)",
+    "tamilHeadline": "வானிலை & சென்சார் எச்சரிக்கை: Fungal & Pest Outbreak — மழை மற்றும் பயிர் பாதுகாப்பை உறுதிசெய்க",
+    "rainProbabilityNext3Hours": 58,
+    "estimatedRainOnsetWindow": "Raining now (2.6 mm/hr at field)",
+    "pressureDelta3hHpa": -2.9,
+    "autoValveProtectionEngaged": true,
+    "autoActionsTaken": [
+      "Auto-locked irrigation solenoid valve (2.6 mm/hr rain detected)"
+    ],
+    "hazards": [
+      {
+        "id": "rain",
+        "category": "Rain & Cloudburst",
+        "severity": "High",
+        "score": 58,
+        "groundEvidence": "Pressure 1008.7 hPa (-2.9 hPa/3h) · Rain gauge 2.6 mm/hr · RH 86%",
+        "openMeteoEvidence": "Next-3h rain prob 48% · Next-6h forecast 0.2 mm",
+        "summary": "Building rain convergence detected between on-field barometer and Open-Meteo hourly radar.",
+        "recommendedAction": "Pause urea/pesticide spraying immediately, cover harvested grain stacks, and engage drip rain-delay."
+      },
+      {
+        "id": "flood",
+        "category": "Flood & Waterlogging",
+        "severity": "Low",
+        "score": 6,
+        "groundEvidence": "Field water level 5.8 cm · Soil saturation 55%",
+        "openMeteoEvidence": "6h rain 0.2 mm · 7-day cumulative 11.1 mm",
+        "summary": "Field drainage level is within safe operating margin.",
+        "recommendedAction": "Keep bund outlets clear before next monsoon spell."
+      },
+      {
+        "id": "wind",
+        "category": "Cyclone / High Wind",
+        "severity": "Low",
+        "score": 24,
+        "groundEvidence": "Anemometer 18.4 km/h · Pressure 1008.7 hPa",
+        "openMeteoEvidence": "Forecast wind gusts up to 21.6 km/h",
+        "summary": "Wind speed is calm and safe for spraying operations.",
+        "recommendedAction": "Normal wind conditions for standard field tasks."
+      },
+      {
+        "id": "heat",
+        "category": "Heatwave Stress",
+        "severity": "Low",
+        "score": 15,
+        "groundEvidence": "Field air 29.4°C · Soil temp 26.8°C",
+        "openMeteoEvidence": "7-day regional peak forecast 30.2°C",
+        "summary": "Canopy and root-zone temperatures remain within crop comfort range.",
+        "recommendedAction": "Standard morning irrigation timing is sufficient."
+      },
+      {
+        "id": "drought",
+        "category": "Drought & Moisture Deficit",
+        "severity": "Low",
+        "score": 4,
+        "groundEvidence": "Root-zone soil moisture 55% · EC 1.35 dS/m",
+        "openMeteoEvidence": "7-day rainfall forecast 11.1 mm",
+        "summary": "Soil moisture reserves are adequate relative to incoming rain.",
+        "recommendedAction": "No drought intervention required right now."
+      },
+      {
+        "id": "pest",
+        "category": "Fungal & Pest Outbreak",
+        "severity": "High",
+        "score": 72,
+        "groundEvidence": "Leaf wetness 71% · Humidity 86% · Temp 29.4°C",
+        "openMeteoEvidence": "7-day avg humidity 81%",
+        "summary": "Prolonged leaf wetness and warm humidity create ideal microclimate for Rice Blast, Blight, and Leaf Folder.",
+        "recommendedAction": "Inspect lower leaf sheaths tomorrow morning; prepare Pseudomonas fluorescens or neem oil bio-spray after rain clears."
+      }
+    ]
+  }
+}

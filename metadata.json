@@ -1,0 +1,6 @@
+{
+  "name": "Uzhavan World",
+  "description": "Smart agricultural intelligence platform for farmers featuring live weather risk alerts in Tamil and regional languages, Tamil Nadu crop sowing coordination, AI market price forecasting, direct farm-to-customer marketplace, shared equipment rentals, government schemes and low-interest loans, smart IoT irrigation control, and an AI farming assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
